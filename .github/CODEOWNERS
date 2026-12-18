@@ -1,0 +1,3 @@
+# Last matching rule wins. Owners are auto-requested as reviewers.
+*            @shereef-M
+/backend/    @shereef-M
