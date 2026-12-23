@@ -1,3 +1,11 @@
 # Last matching rule wins. Owners are auto-requested as reviewers.
-*            @shereef-M
-/backend/    @shereef-M
+# Teams build; Sherif oversees data, Musa oversees frontend and design-QA.
+
+*                @shereef-M @lotmanatha
+
+/backend/        @circuit-fyp/backend
+/data/           @circuit-fyp/data @shereef-M
+/frontend/       @circuit-fyp/frontend @lotmanatha
+/docs/design/    @circuit-fyp/design-qa @lotmanatha
+/docs/testing/   @circuit-fyp/design-qa @lotmanatha
+/.github/        @shereef-M @lotmanatha
